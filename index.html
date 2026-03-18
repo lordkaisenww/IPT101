@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+
+  <!-- Google Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="app">
+
+    <h1>🌦️ Weather Now</h1>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city..." />
+      <button onclick="getWeather()">
+        <span class="material-symbols-outlined">search</span>
+      </button>
+    </div>
+
+    <div id="weatherCard" class="weather-card hidden">
+
+      <h2 id="cityName"></h2>
+
+      <!-- Big Weather Icon -->
+      <span id="weatherIcon" class="material-symbols-outlined weather-icon">
+        cloud
+      </span>
+
+      <!-- Temperature -->
+      <div id="temp" class="temperature"></div>
+
+      <!-- Description -->
+      <p id="desc" class="description"></p>
+
+      <!-- Extra Info -->
+      <div class="extra">
+        <div>
+          <span class="material-symbols-outlined">water_drop</span>
+          <p id="humidity"></p>
+        </div>
+
+        <div>
+          <span class="material-symbols-outlined">air</span>
+          <p id="wind"></p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

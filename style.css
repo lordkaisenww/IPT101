@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* App Container */
+.app {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 25px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.search-box button {
+    background: #0077ff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #005fcc;
+}
+
+/* Weather Card */
+.weather-card {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Big Weather Icon */
+.weather-icon {
+    font-size: 100px;
+    margin: 10px 0;
+}
+
+/* Temperature Style */
+.temperature {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+/* Description */
+.description {
+    text-transform: capitalize;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* Extra Info */
+.extra {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.extra div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.extra span {
+    font-size: 30px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .temperature {
+        font-size: 48px;
+    }
+
+    .weather-icon {
+        font-size: 80px;
+    }
+}
